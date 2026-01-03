@@ -1,0 +1,51 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Env files (do not commit secrets)
+.env
+.env.*
+.env.local
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# Streamlit cache / config
+.streamlit/
+
+# Data, models, and artifacts
+data/
+models/
+*.db
+*.sqlite
+
+# Distribution / build
+dist/
+build/
+.dist/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Keys and certificates
+*.pem
+*.key
+*.crt
+
+# Tests
+'test' artifacts
+.pytest_cache/
+
+# Logs
+*.log
+
+# Others
+*.egg-info/
